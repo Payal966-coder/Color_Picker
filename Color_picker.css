@@ -1,0 +1,517 @@
+body{
+    background: url(bg-image.jpeg);
+}
+.main{
+    width:450px;
+    height:400px;
+    border:1px solid transparent;
+    margin-left:5%;
+    margin-top:5%;
+    background-color:white;
+    border-radius:10px;
+    box-shadow: rgba(0, 0, 0, 0.25) 0px 54px 55px, rgba(0, 0, 0, 0.12) 0px -12px 30px, rgba(0, 0, 0, 0.12) 0px 4px 6px,
+     rgba(0, 0, 0, 0.17) 0px 12px 13px, rgba(0, 0, 0, 0.09) 0px -3px 5px;
+}
+.colorbox{
+    width:95%;
+    height:80%;
+    border:1px solid transparent;
+    margin-top:3%;
+    overflow-y: scroll;
+    margin-left:5%;
+}
+.text1{
+    visibility: hidden;
+    text-align: center;
+    margin-top:40%;
+}
+.box1:hover .text1{
+    visibility: visible;
+}
+.box2:hover .text1{
+    visibility: visible;
+}
+.box3:hover .text1{
+    visibility: visible;
+}
+.box4:hover .text1{
+    visibility: visible;
+}
+.box5:hover .text1{
+    visibility: visible;
+}
+.box6:hover .text1{
+    visibility: visible;
+}
+.box7:hover .text1{
+    visibility: visible;
+}
+.box8:hover .text1{
+    visibility: visible;
+}
+.box9:hover .text1{
+    visibility: visible;
+}
+.box10:hover .text1{
+    visibility: visible;
+}
+.box11:hover .text1{
+    visibility: visible;
+}
+.box12:hover .text1{
+    visibility: visible;
+}
+.box13:hover .text1{
+    visibility: visible;
+}
+.box14:hover .text1{
+    visibility: visible;
+}
+.box15:hover .text1{
+    visibility: visible;
+}
+.box16:hover .text1{
+    visibility: visible;
+}
+.box17:hover .text1{
+    visibility: visible;
+}
+.box18:hover .text1{
+    visibility: visible;
+}
+.box19:hover .text1{
+    visibility: visible;
+}
+.box20:hover .text1{
+    visibility: visible;
+}
+.box21:hover .text1{
+    visibility: visible;
+}
+.box22:hover .text1{
+    visibility: visible;
+}
+.box23:hover .text1{
+    visibility: visible;
+}
+.box24:hover .text1{
+    visibility: visible;
+}
+.box25:hover .text1{
+    visibility: visible;
+}
+.box26:hover .text1{
+    visibility: visible;
+}
+.box27:hover .text1{
+    visibility: visible;
+}
+.box28:hover .text1{
+    visibility: visible;
+}
+.box1{
+    width:85px;
+    height:80px;
+    border:1px solid transparent;
+    float: left;
+    margin-top:5%;
+    background-color: grey;
+    cursor:pointer;
+    box-shadow: rgba(0, 0, 0, 0.07) 0px 1px 2px, rgba(0, 0, 0, 0.07) 0px 2px 4px, rgba(0, 0, 0, 0.07) 0px 4px 8px, rgba(0, 0, 0, 0.07) 0px 8px 16px,
+     rgba(0, 0, 0, 0.07) 0px 16px 32px, rgba(0, 0, 0, 0.07) 0px 32px 64px;
+}
+.box2{
+    width:85px;
+    height:80px;
+    border:1px solid transparent;
+    float: left;
+    margin-left:3%;
+    margin-top:5%;
+    background-color:rosybrown;
+    cursor:pointer;
+    box-shadow: rgba(0, 0, 0, 0.07) 0px 1px 2px, rgba(0, 0, 0, 0.07) 0px 2px 4px, rgba(0, 0, 0, 0.07) 0px 4px 8px, rgba(0, 0, 0, 0.07) 0px 8px 16px,
+    rgba(0, 0, 0, 0.07) 0px 16px 32px, rgba(0, 0, 0, 0.07) 0px 32px 64px;
+}
+.box3{
+    width:85px;
+    height:80px;
+    border:1px solid transparent;
+    float: left;
+    margin-left:3%;
+    margin-top:5%;
+    background-color:blue;
+    cursor:pointer;
+    box-shadow: rgba(0, 0, 0, 0.07) 0px 1px 2px, rgba(0, 0, 0, 0.07) 0px 2px 4px, rgba(0, 0, 0, 0.07) 0px 4px 8px, rgba(0, 0, 0, 0.07) 0px 8px 16px,
+    rgba(0, 0, 0, 0.07) 0px 16px 32px, rgba(0, 0, 0, 0.07) 0px 32px 64px;
+}
+.box4{
+    width:85px;
+    height:80px;
+    border:1px solid transparent;
+    float: left;
+    margin-left:3%;
+    margin-top:5%;
+    background-color: Orange;
+    cursor:pointer;
+    box-shadow: rgba(0, 0, 0, 0.07) 0px 1px 2px, rgba(0, 0, 0, 0.07) 0px 2px 4px, rgba(0, 0, 0, 0.07) 0px 4px 8px, rgba(0, 0, 0, 0.07) 0px 8px 16px,
+    rgba(0, 0, 0, 0.07) 0px 16px 32px, rgba(0, 0, 0, 0.07) 0px 32px 64px;
+}
+.box5{
+    width:85px;
+    height:80px;
+    border:1px solid transparent;
+    float: left;
+    margin-top:5%;
+    background-color:pink;
+    cursor:pointer;
+    box-shadow: rgba(0, 0, 0, 0.07) 0px 1px 2px, rgba(0, 0, 0, 0.07) 0px 2px 4px, rgba(0, 0, 0, 0.07) 0px 4px 8px, rgba(0, 0, 0, 0.07) 0px 8px 16px,
+    rgba(0, 0, 0, 0.07) 0px 16px 32px, rgba(0, 0, 0, 0.07) 0px 32px 64px;
+}
+.box6{
+    width:85px;
+    height:80px;
+    border:1px solid transparent;
+    float: left;
+    margin-left:3%;
+    margin-top:5%;
+    background-color: yellowgreen;
+    cursor:pointer;
+    box-shadow: rgba(0, 0, 0, 0.07) 0px 1px 2px, rgba(0, 0, 0, 0.07) 0px 2px 4px, rgba(0, 0, 0, 0.07) 0px 4px 8px, rgba(0, 0, 0, 0.07) 0px 8px 16px,
+    rgba(0, 0, 0, 0.07) 0px 16px 32px, rgba(0, 0, 0, 0.07) 0px 32px 64px;
+}
+.box7{
+    width:85px;
+    height:80px;
+    border:1px solid transparent;
+    float: left;
+    margin-left:3%;
+    margin-top:5%;
+    background-color: goldenrod;
+    cursor:pointer;
+    box-shadow: rgba(0, 0, 0, 0.07) 0px 1px 2px, rgba(0, 0, 0, 0.07) 0px 2px 4px, rgba(0, 0, 0, 0.07) 0px 4px 8px, rgba(0, 0, 0, 0.07) 0px 8px 16px,
+    rgba(0, 0, 0, 0.07) 0px 16px 32px, rgba(0, 0, 0, 0.07) 0px 32px 64px;
+}
+.box8{
+    width:85px;
+    height:80px;
+    border:1px solid transparent;
+    float: left;
+    margin-left:3%;
+    margin-top:5%;
+    background-color: orangered;
+    cursor:pointer;
+    box-shadow: rgba(0, 0, 0, 0.07) 0px 1px 2px, rgba(0, 0, 0, 0.07) 0px 2px 4px, rgba(0, 0, 0, 0.07) 0px 4px 8px, rgba(0, 0, 0, 0.07) 0px 8px 16px,
+    rgba(0, 0, 0, 0.07) 0px 16px 32px, rgba(0, 0, 0, 0.07) 0px 32px 64px;
+}
+.box9{
+    width:85px;
+    height:80px;
+    border:1px solid transparent;
+    float: left;
+    margin-top:5%;
+    background-color: aqua;
+    cursor:pointer;
+    box-shadow: rgba(0, 0, 0, 0.07) 0px 1px 2px, rgba(0, 0, 0, 0.07) 0px 2px 4px, rgba(0, 0, 0, 0.07) 0px 4px 8px, rgba(0, 0, 0, 0.07) 0px 8px 16px,
+    rgba(0, 0, 0, 0.07) 0px 16px 32px, rgba(0, 0, 0, 0.07) 0px 32px 64px;
+}
+.box10{
+    width:85px;
+    height:80px;
+    border:1px solid transparent;
+    float: left;
+    margin-left:3%;
+    margin-top:5%;
+    background-color: green;
+    cursor:pointer;
+    box-shadow: rgba(0, 0, 0, 0.07) 0px 1px 2px, rgba(0, 0, 0, 0.07) 0px 2px 4px, rgba(0, 0, 0, 0.07) 0px 4px 8px, rgba(0, 0, 0, 0.07) 0px 8px 16px,
+    rgba(0, 0, 0, 0.07) 0px 16px 32px, rgba(0, 0, 0, 0.07) 0px 32px 64px;
+}
+.box11{
+    width:85px;
+    height:80px;
+    border:1px solid transparent;
+    float: left;
+    margin-left:3%;
+    margin-top:5%;
+    background-color:yellow;
+    cursor:pointer;
+    box-shadow: rgba(0, 0, 0, 0.07) 0px 1px 2px, rgba(0, 0, 0, 0.07) 0px 2px 4px, rgba(0, 0, 0, 0.07) 0px 4px 8px, rgba(0, 0, 0, 0.07) 0px 8px 16px,
+    rgba(0, 0, 0, 0.07) 0px 16px 32px, rgba(0, 0, 0, 0.07) 0px 32px 64px;
+}
+.box12{
+    width:85px;
+    height:80px;
+    border:1px solid transparent;
+    float: left;
+    margin-left:3%;
+    margin-top:5%;
+    background-color:red;
+    cursor:pointer;
+    box-shadow: rgba(0, 0, 0, 0.07) 0px 1px 2px, rgba(0, 0, 0, 0.07) 0px 2px 4px, rgba(0, 0, 0, 0.07) 0px 4px 8px, rgba(0, 0, 0, 0.07) 0px 8px 16px,
+    rgba(0, 0, 0, 0.07) 0px 16px 32px, rgba(0, 0, 0, 0.07) 0px 32px 64px;
+}
+.box13{
+    width:85px;
+    height:80px;
+    border:1px solid transparent;
+    float: left;
+    /* margin-left:3%; */
+    margin-top:5%;
+    background-color:maroon;
+    cursor:pointer;
+    box-shadow: rgba(0, 0, 0, 0.07) 0px 1px 2px, rgba(0, 0, 0, 0.07) 0px 2px 4px, rgba(0, 0, 0, 0.07) 0px 4px 8px, rgba(0, 0, 0, 0.07) 0px 8px 16px,
+    rgba(0, 0, 0, 0.07) 0px 16px 32px, rgba(0, 0, 0, 0.07) 0px 32px 64px;
+}
+.box14{
+    width:85px;
+    height:80px;
+    border:1px solid transparent;
+    float: left;
+    margin-left:3%;
+    margin-top:5%;
+    background-color:teal;
+    cursor:pointer;
+    box-shadow: rgba(0, 0, 0, 0.07) 0px 1px 2px, rgba(0, 0, 0, 0.07) 0px 2px 4px, rgba(0, 0, 0, 0.07) 0px 4px 8px, rgba(0, 0, 0, 0.07) 0px 8px 16px,
+    rgba(0, 0, 0, 0.07) 0px 16px 32px, rgba(0, 0, 0, 0.07) 0px 32px 64px;
+}
+.box15{
+    width:85px;
+    height:80px;
+    border:1px solid transparent;
+    float: left;
+    margin-left:3%;
+    margin-top:5%;
+    background-color:peachpuff;
+    cursor:pointer;
+    box-shadow: rgba(0, 0, 0, 0.07) 0px 1px 2px, rgba(0, 0, 0, 0.07) 0px 2px 4px, rgba(0, 0, 0, 0.07) 0px 4px 8px, rgba(0, 0, 0, 0.07) 0px 8px 16px,
+    rgba(0, 0, 0, 0.07) 0px 16px 32px, rgba(0, 0, 0, 0.07) 0px 32px 64px;
+}
+.box16{
+    width:85px;
+    height:80px;
+    border:1px solid transparent;
+    float: left;
+    margin-left:3%;
+    margin-top:5%;
+    background-color:magenta;
+    cursor:pointer;
+    box-shadow: rgba(0, 0, 0, 0.07) 0px 1px 2px, rgba(0, 0, 0, 0.07) 0px 2px 4px, rgba(0, 0, 0, 0.07) 0px 4px 8px, rgba(0, 0, 0, 0.07) 0px 8px 16px,
+    rgba(0, 0, 0, 0.07) 0px 16px 32px, rgba(0, 0, 0, 0.07) 0px 32px 64px;
+}
+.box17{
+    width:85px;
+    height:80px;
+    border:1px solid transparent;
+    float: left;
+    /* margin-left:3%; */
+    margin-top:5%;
+    background-color:seagreen;
+    cursor:pointer;
+    box-shadow: rgba(0, 0, 0, 0.07) 0px 1px 2px, rgba(0, 0, 0, 0.07) 0px 2px 4px, rgba(0, 0, 0, 0.07) 0px 4px 8px, rgba(0, 0, 0, 0.07) 0px 8px 16px,
+    rgba(0, 0, 0, 0.07) 0px 16px 32px, rgba(0, 0, 0, 0.07) 0px 32px 64px;
+}
+.box18{
+    width:85px;
+    height:80px;
+    border:1px solid transparent;
+    float: left;
+    margin-left:3%;
+    margin-top:5%;
+    background-color:burlywood;
+    cursor:pointer;
+    box-shadow: rgba(0, 0, 0, 0.07) 0px 1px 2px, rgba(0, 0, 0, 0.07) 0px 2px 4px, rgba(0, 0, 0, 0.07) 0px 4px 8px, rgba(0, 0, 0, 0.07) 0px 8px 16px,
+    rgba(0, 0, 0, 0.07) 0px 16px 32px, rgba(0, 0, 0, 0.07) 0px 32px 64px;
+}
+.box19{
+    width:85px;
+    height:80px;
+    border:1px solid transparent;
+    float: left;
+    margin-left:3%;
+    margin-top:5%;
+    background-color:mintcream;
+    cursor:pointer;
+    box-shadow: rgba(0, 0, 0, 0.07) 0px 1px 2px, rgba(0, 0, 0, 0.07) 0px 2px 4px, rgba(0, 0, 0, 0.07) 0px 4px 8px, rgba(0, 0, 0, 0.07) 0px 8px 16px,
+    rgba(0, 0, 0, 0.07) 0px 16px 32px, rgba(0, 0, 0, 0.07) 0px 32px 64px;
+}
+.box20{
+    width:85px;
+    height:80px;
+    border:1px solid transparent;
+    float: left;
+    margin-left:3%;
+    margin-top:5%;
+    background-color:indianred;
+    cursor:pointer;
+    box-shadow: rgba(0, 0, 0, 0.07) 0px 1px 2px, rgba(0, 0, 0, 0.07) 0px 2px 4px, rgba(0, 0, 0, 0.07) 0px 4px 8px, rgba(0, 0, 0, 0.07) 0px 8px 16px,
+    rgba(0, 0, 0, 0.07) 0px 16px 32px, rgba(0, 0, 0, 0.07) 0px 32px 64px;
+}
+.box21{
+    width:85px;
+    height:80px;
+    border:1px solid transparent;
+    float: left;
+    /* margin-left:3%; */
+    margin-top:5%;
+    background-color:peru;
+    cursor:pointer;
+    box-shadow: rgba(0, 0, 0, 0.07) 0px 1px 2px, rgba(0, 0, 0, 0.07) 0px 2px 4px, rgba(0, 0, 0, 0.07) 0px 4px 8px, rgba(0, 0, 0, 0.07) 0px 8px 16px,
+    rgba(0, 0, 0, 0.07) 0px 16px 32px, rgba(0, 0, 0, 0.07) 0px 32px 64px;
+}
+.box22{
+    width:85px;
+    height:80px;
+    border:1px solid transparent;
+    float: left;
+    margin-left:3%;
+    margin-top:5%;
+    background-color:firebrick;
+    cursor:pointer;
+    box-shadow: rgba(0, 0, 0, 0.07) 0px 1px 2px, rgba(0, 0, 0, 0.07) 0px 2px 4px, rgba(0, 0, 0, 0.07) 0px 4px 8px, rgba(0, 0, 0, 0.07) 0px 8px 16px,
+    rgba(0, 0, 0, 0.07) 0px 16px 32px, rgba(0, 0, 0, 0.07) 0px 32px 64px;
+}
+.box23{
+    width:85px;
+    height:80px;
+    border:1px solid transparent;
+    float: left;
+    margin-left:3%;
+    margin-top:5%;
+    background-color:darkkhaki;
+    cursor:pointer;
+    box-shadow: rgba(0, 0, 0, 0.07) 0px 1px 2px, rgba(0, 0, 0, 0.07) 0px 2px 4px, rgba(0, 0, 0, 0.07) 0px 4px 8px, rgba(0, 0, 0, 0.07) 0px 8px 16px,
+    rgba(0, 0, 0, 0.07) 0px 16px 32px, rgba(0, 0, 0, 0.07) 0px 32px 64px;
+}
+.box24{
+    width:85px;
+    height:80px;
+    border:1px solid transparent;
+    float: left;
+    margin-left:3%;
+    margin-top:5%;
+    background-color:cornflowerblue;
+    cursor:pointer;
+    box-shadow: rgba(0, 0, 0, 0.07) 0px 1px 2px, rgba(0, 0, 0, 0.07) 0px 2px 4px, rgba(0, 0, 0, 0.07) 0px 4px 8px, rgba(0, 0, 0, 0.07) 0px 8px 16px,
+    rgba(0, 0, 0, 0.07) 0px 16px 32px, rgba(0, 0, 0, 0.07) 0px 32px 64px;
+}
+.box25{
+    width:85px;
+    height:80px;
+    border:1px solid transparent;
+    float: left;
+    /* margin-left:3%; */
+    margin-top:5%;
+    background-color:chocolate;
+    cursor:pointer;
+    box-shadow: rgba(0, 0, 0, 0.07) 0px 1px 2px, rgba(0, 0, 0, 0.07) 0px 2px 4px, rgba(0, 0, 0, 0.07) 0px 4px 8px, rgba(0, 0, 0, 0.07) 0px 8px 16px,
+    rgba(0, 0, 0, 0.07) 0px 16px 32px, rgba(0, 0, 0, 0.07) 0px 32px 64px;
+}
+.box26{
+    width:85px;
+    height:80px;
+    border:1px solid transparent;
+    float: left;
+    margin-left:3%;
+    margin-top:5%;
+    background-color:cadetblue;
+    cursor:pointer;
+    box-shadow: rgba(0, 0, 0, 0.07) 0px 1px 2px, rgba(0, 0, 0, 0.07) 0px 2px 4px, rgba(0, 0, 0, 0.07) 0px 4px 8px, rgba(0, 0, 0, 0.07) 0px 8px 16px,
+    rgba(0, 0, 0, 0.07) 0px 16px 32px, rgba(0, 0, 0, 0.07) 0px 32px 64px;
+}
+.box27{
+    width:85px;
+    height:80px;
+    border:1px solid transparent;
+    float: left;
+    margin-left:3%;
+    margin-top:5%;
+    background-color:bisque;
+    cursor:pointer;
+    box-shadow: rgba(0, 0, 0, 0.07) 0px 1px 2px, rgba(0, 0, 0, 0.07) 0px 2px 4px, rgba(0, 0, 0, 0.07) 0px 4px 8px, rgba(0, 0, 0, 0.07) 0px 8px 16px,
+    rgba(0, 0, 0, 0.07) 0px 16px 32px, rgba(0, 0, 0, 0.07) 0px 32px 64px;
+}
+.box28{
+    width:85px;
+    height:80px;
+    border:1px solid transparent;
+    float: left;
+    margin-left:3%;
+    margin-top:5%;
+    background-color:azure;
+    cursor:pointer;
+    box-shadow: rgba(0, 0, 0, 0.07) 0px 1px 2px, rgba(0, 0, 0, 0.07) 0px 2px 4px, rgba(0, 0, 0, 0.07) 0px 4px 8px, rgba(0, 0, 0, 0.07) 0px 8px 16px,
+    rgba(0, 0, 0, 0.07) 0px 16px 32px, rgba(0, 0, 0, 0.07) 0px 32px 64px;
+}
+.inp1{
+    width:80%;
+    height:40px;
+    margin-left:4%;
+    margin-top:4%;
+    border-radius:10px;
+}
+.search{
+    width:40px;
+    height:45px;
+    border:1px solid black;
+    float:right;
+    margin-top:-45px;
+    margin-right:20px;
+    border-radius:10px;
+    box-shadow: rgba(0, 0, 0, 0.17) 0px -23px 25px 0px inset, rgba(0, 0, 0, 0.15) 0px -36px 30px 0px inset, rgba(0, 0, 0, 0.1) 0px -79px 40px 0px inset,
+    rgba(0, 0, 0, 0.06) 0px 2px 1px, rgba(0, 0, 0, 0.09) 0px 4px 2px, rgba(0, 0, 0, 0.09) 0px 8px 4px, rgba(0, 0, 0, 0.09) 0px 16px 8px, 
+    rgba(0, 0, 0, 0.09) 0px 32px 16px;
+}
+.inp1:hover{
+    box-shadow: rgba(0, 0, 0, 0.15) 1.95px 1.95px 2.6px;
+}
+.search:hover{
+    cursor: pointer;
+}
+h1{
+    font-size:80px;
+    text-align:center;
+}
+@media only screen and (max-width: 600px) {
+    h1{
+        font-size:60px;
+    }
+    .main{
+        width:80%;
+        margin-left:8%;
+        margin-top:-5%;
+    }
+    .inp1{
+        width:70%;
+    }
+    .search{
+        margin-left:-4px;
+    }
+  }
+  .popup {
+    width:300px;
+    height:300px;
+    display: none;
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: white;
+    padding: 20px;
+    border-radius: 10px;
+    z-index: 1000;
+  }
+  .popup button {
+    width:100px;
+    height:50px;
+    margin-top: 10px;
+    background-color: #4CAF50;
+    margin-left:35%;
+    margin-top:40%;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+    box-shadow: rgba(0, 0, 0, 0.17) 0px -23px 25px 0px inset, rgba(0, 0, 0, 0.15) 0px -36px 30px 0px inset, rgba(0, 0, 0, 0.1) 0px -79px 40px 0px inset,
+    rgba(0, 0, 0, 0.06) 0px 2px 1px, rgba(0, 0, 0, 0.09) 0px 4px 2px, rgba(0, 0, 0, 0.09) 0px 8px 4px, rgba(0, 0, 0, 0.09) 0px 16px 8px, 
+    rgba(0, 0, 0, 0.09) 0px 32px 16px;
+  }
